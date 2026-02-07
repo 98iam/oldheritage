@@ -2,14 +2,14 @@ import React, { useState } from 'react';
 import { useParams, Link, Navigate } from 'react-router-dom';
 import { VideoPlayer } from '../components/VideoPlayer';
 import { getMonumentById } from '../data/monuments';
-import { getVideoByMonumentId } from '../data/videos';
 
 const MonumentDetail: React.FC = () => {
   const { id } = useParams<{ id: string }>();
   const [showFullHistory, setShowFullHistory] = useState(false);
   
   const monument = id ? getMonumentById(id) : undefined;
-  const video = id ? getVideoByMonumentId(id) : undefined;
+  // Video lookup temporarily disabled - will integrate with YouTube API later
+  const video = undefined;
 
   if (!monument) {
     return <Navigate to="/explore" replace />;

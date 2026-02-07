@@ -10,13 +10,23 @@ interface VideoCardProps {
 
 export const VideoCard: React.FC<VideoCardProps> = ({ video, showLink = true }) => {
   return (
-    <div className="flex flex-col gap-2 sm:gap-3">
-      <VideoPlayer video={video} className="rounded-lg sm:rounded-xl" />
+    <div className="flex flex-col gap-2 sm:gap-3 group">
+      {/* Thumbnail with link to video detail */}
+      <Link to={`/video/${video.id}`} className="block relative overflow-hidden rounded-lg sm:rounded-xl">
+        <VideoPlayer video={video} className="rounded-lg sm:rounded-xl" />
+        {/* Hover overlay */}
+        <div className="absolute inset-0 bg-black/0 group-hover:bg-black/20 transition-colors flex items-center justify-center">
+          <span className="material-symbols-outlined text-white opacity-0 group-hover:opacity-100 text-4xl transition-opacity">
+            play_circle
+          </span>
+        </div>
+      </Link>
+      
       <div className="px-0.5 sm:px-1">
         <h3 className="text-text-main dark:text-white text-sm sm:text-base font-bold font-serif leading-tight line-clamp-2">
-          {showLink && video.monumentId ? (
+          {showLink ? (
             <Link 
-              to={`/monument/${video.monumentId}`}
+              to={`/video/${video.id}`}
               className="hover:text-primary transition-colors"
             >
               {video.title}

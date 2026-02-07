@@ -76,11 +76,9 @@ const Header: React.FC = () => {
           {/* Desktop Navigation */}
           <div className="hidden lg:flex flex-1 justify-end gap-6 xl:gap-8 items-center">
             <nav className="flex items-center gap-6 xl:gap-8">
-              <Link to="/explore" className="text-sm font-medium text-text-main dark:text-gray-200 hover:text-primary transition-colors">Explore</Link>
-              <a href="#" className="text-sm font-medium text-text-main dark:text-gray-200 hover:text-primary transition-colors">Eras</a>
-              <a href="#" className="text-sm font-medium text-text-main dark:text-gray-200 hover:text-primary transition-colors">Cities</a>
-              <a href="#" className="text-sm font-medium text-text-main dark:text-gray-200 hover:text-primary transition-colors">Documentaries</a>
-              <a href="#" className="text-sm font-medium text-text-main dark:text-gray-200 hover:text-primary transition-colors">About Us</a>
+              <Link to="/explore" className="text-sm font-medium text-text-main dark:text-gray-200 hover:text-primary transition-colors">Videos</Link>
+              <Link to="/youtube" className="text-sm font-medium text-text-main dark:text-gray-200 hover:text-primary transition-colors">YouTube</Link>
+              <Link to="/about" className="text-sm font-medium text-text-main dark:text-gray-200 hover:text-primary transition-colors">About Us</Link>
             </nav>
 
             {/* Dark Mode Toggle */}
@@ -140,36 +138,22 @@ const Header: React.FC = () => {
                   onClick={() => setIsMenuOpen(false)}
                   className="text-base sm:text-lg font-medium text-text-main dark:text-gray-200 hover:text-primary transition-colors py-3 px-2 border-b border-[#e7dada] dark:border-[#3a2a2a] last:border-0"
                 >
-                  Explore
+                  Videos
                 </Link>
-                <a 
-                  href="#" 
+                <Link 
+                  to="/youtube" 
                   onClick={() => setIsMenuOpen(false)}
                   className="text-base sm:text-lg font-medium text-text-main dark:text-gray-200 hover:text-primary transition-colors py-3 px-2 border-b border-[#e7dada] dark:border-[#3a2a2a] last:border-0"
                 >
-                  Eras
-                </a>
-                <a 
-                  href="#" 
-                  onClick={() => setIsMenuOpen(false)}
-                  className="text-base sm:text-lg font-medium text-text-main dark:text-gray-200 hover:text-primary transition-colors py-3 px-2 border-b border-[#e7dada] dark:border-[#3a2a2a] last:border-0"
-                >
-                  Cities
-                </a>
-                <a 
-                  href="#" 
-                  onClick={() => setIsMenuOpen(false)}
-                  className="text-base sm:text-lg font-medium text-text-main dark:text-gray-200 hover:text-primary transition-colors py-3 px-2 border-b border-[#e7dada] dark:border-[#3a2a2a] last:border-0"
-                >
-                  Documentaries
-                </a>
-                <a 
-                  href="#" 
+                  YouTube
+                </Link>
+                <Link 
+                  to="/about" 
                   onClick={() => setIsMenuOpen(false)}
                   className="text-base sm:text-lg font-medium text-text-main dark:text-gray-200 hover:text-primary transition-colors py-3 px-2"
                 >
                   About Us
-                </a>
+                </Link>
               </nav>
             </div>
           </div>

@@ -3,6 +3,9 @@ import Layout from './layouts/Layout';
 import Home from './pages/Home';
 import MonumentDetail from './pages/MonumentDetail';
 import Explore from './pages/Explore';
+import About from './pages/About';
+import YouTube from './pages/YouTube';
+import VideoDetail from './pages/VideoDetail';
 
 function App() {
   return (
@@ -11,6 +14,9 @@ function App() {
         <Route path="/" element={<Layout />}>
           <Route index element={<Home />} />
           <Route path="explore" element={<Explore />} />
+          <Route path="about" element={<About />} />
+          <Route path="youtube" element={<YouTube />} />
+          <Route path="video/:id" element={<VideoDetail />} />
           <Route path="monument/:id" element={<MonumentDetail />} />
           {/* Legacy route redirect */}
           <Route path="monument/detail" element={<Explore />} />
