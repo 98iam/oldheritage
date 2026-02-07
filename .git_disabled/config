@@ -1,0 +1,15 @@
+[core]
+	repositoryformatversion = 0
+	filemode = false
+	bare = false
+	logallrefupdates = true
+	symlinks = false
+	ignorecase = true
+[remote "origin"]
+	url = https://github.com/98iam/oldheritage.git
+	fetch = +refs/heads/*:refs/remotes/origin/*
+[branch "old-heritage-react-ts-setup-17345770075205167640"]
+	remote = origin
+	merge = refs/heads/old-heritage-react-ts-setup-17345770075205167640
+	vscode-merge-base = origin/old-heritage-site-5803465959464021539
+	vscode-merge-base = origin/old-heritage-site-5803465959464021539
