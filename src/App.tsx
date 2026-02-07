@@ -7,6 +7,8 @@ import About from './pages/About';
 import YouTube from './pages/YouTube';
 import VideoDetail from './pages/VideoDetail';
 
+// App version: 2.0 - YouTube API Integration
+
 function App() {
   return (
     <BrowserRouter>
